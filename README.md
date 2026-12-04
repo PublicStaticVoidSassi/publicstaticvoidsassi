@@ -8,7 +8,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=844FC1&height=200&section=header&text=Aimen%20Sassi&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Developer%20%7C%20Hacker%20%7C%20Reverse%20Engineer&descAlignY=55&descSize=18" width="100%" />
 
-<a href="https://tryhackme.com/p/sassi.aimen">
+<a href="https://tryhackme.com/p/Sassi.Aimen">
   <img src="https://img.shields.io/badge/TRYHACKME-TOP%201%25-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" height="35" />
 </a>
 
