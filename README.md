@@ -114,29 +114,7 @@ Check out my repositories for more experiments, side projects, and questionable 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=PublicStaticVoidSassi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PublicStaticVoidSassi&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
-
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=PublicStaticVoidSassi&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## `$ git contributions`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PublicStaticVoidSassi&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
-### Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/PublicStaticVoidSassi/PublicStaticVoidSassi/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
 
 </div>
 
@@ -147,7 +125,7 @@ Check out my repositories for more experiments, side projects, and questionable 
 <div align="center">
 
 <a href="https://tryhackme.com/p/sassi.aimen">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/sassi.aimen.png" alt="TryHackMe profile" />
+  <img src="https://cdn-images.tryhackme.com/public-profile/Sassi.Aimen/badge-dark-301383dfe62b.png" alt="Sassi.Aimen's TryHackMe badge." width="400">
 </a>
 
 <br/>
