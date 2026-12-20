@@ -104,7 +104,7 @@ A few things I've worked on:
 | **UniFlow CRM** | CRM for managing leads, contacts, opportunities, and sales workflows. | ASP.NET, Angular, SQL Server |
 | **U-CRM Lite** | Mobile CRM companion application. | React Native, Expo, TypeScript |
 | **ITOMonitor** | Infrastructure monitoring for services and databases. | .NET, SQL Server |
-| **Tassili Airlines** | Supplier and consultation management. My first ASP.NET project, built in 2024 for learning and training. | ASP.NET, Identity, SQLite |
+| **Air-CMS** | Supplier and consultation management. My first ASP.NET project, built in 2024 for learning and training. | ASP.NET, Identity, SQLite |
 
 Check out my repositories for more experiments, side projects, and questionable engineering decisions.
 
